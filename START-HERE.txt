@@ -1,0 +1,20 @@
+MARSY McMARSFACE | CM 220 PORTFOLIO REVIEW COPY
+
+Unzip and open index.html. The site includes the original Marsy branding,
+a homepage positioning statement, About page with a professional biography,
+résumé PDF, five work samples, and a draft RPIE reflection.
+
+The Know Your Resources strategy, implementation plan, and presentation
+are three materials from ONE project. The other four samples are the SHC
+media pitch, Disney analysis, SHC recruiting brochure, and Out of Frame
+press release. Originals remain unchanged; the public-facing pitch and
+press release omit personal contact details, and the press release is
+marked as a fictional classroom exercise.
+
+Before publication, review the reflection and any instructor feedback.
+Confirm you have permission to show the brochure's club photos and logo.
+Test on your phone after deployment, then submit the live URL in Canvas.
+Do not treat this ZIP or the local preview as the Canvas submission.
+
+If deploying to the existing repository, merge the included site files.
+Leave unrelated pages, existing domain settings, and workflows alone.
